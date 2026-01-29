@@ -1,0 +1,19 @@
+{
+  "name": "movies-embedding-gemma",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "seed": "bun seed.ts",
+    "search": "bun search.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@lancedb/lancedb": "^0.23.0",
+    "ollama": "^0.6.3"
+  }
+}
